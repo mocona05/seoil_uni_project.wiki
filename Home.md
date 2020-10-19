@@ -2,7 +2,8 @@ ESP32 DEVKIT DOIT MODULE을 사용한 C언어 학습 프로젝트 진행
 
 ESP2 DOIT KIET는 ESPRESSIF사의 ESP32 MODEL을 사용한 제품이다.
 
-[ESP32 DEVKIT DOIT GITHUB링크](https://github.com/espressif/arduino-esp32/issues/544)
+[ESP32 DEVKIT DOIT GITHUB링크](https://github.com/playelek/pinout-doit-32devkitv1)
+![ESP32 DEVKIT DOIT  CIRCUIT 링크](https://docs.zoho.com/file/kohvpddd1cff937ec4de5a828ac624e60a74d)
 ![ESP32 DEVKIT DOIT 이미지](https://user-images.githubusercontent.com/11598835/96086997-1f078280-0efe-11eb-97f0-928dc4777cde.png)
 
 
