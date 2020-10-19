@@ -2,7 +2,7 @@ ESP32 DEVKIT DOIT MODULE을 사용한 C언어 학습 프로젝트 진행
 
 ESP2 DOIT KIET는 ESPRESSIF사의 ESP32 MODEL을 사용한 제품이다.
 
-[ESP32 DEVKIT DOIT GITHUB링크](https://github.com/Nicholas3388/LuaNode)
+[ESP32 DEVKIT DOIT GITHUB 링크](https://github.com/Nicholas3388/LuaNode)
 
 [ESP32 DEVKIT DOIT  CIRCUIT 링크](https://docs.zoho.com/file/kohvpddd1cff937ec4de5a828ac624e60a74d)
 
