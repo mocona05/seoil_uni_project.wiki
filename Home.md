@@ -23,3 +23,7 @@ ESP32 DEVKIT DOIT KIT는 WROOM-32 모듈을이 장착되었으며 USB 포트와 
 
 ![2D PCB 외관](https://user-images.githubusercontent.com/11598835/96087193-71e13a00-0efe-11eb-8aa7-b5da6ddde902.png)
 ![3D PCB 외관](https://user-images.githubusercontent.com/11598835/96398372-ad357e80-1206-11eb-90f1-ac7ee1629436.png)
+
+온도센값을 WEB SERVER로 동작시켜 표시
+
+
