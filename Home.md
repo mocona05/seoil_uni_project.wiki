@@ -13,14 +13,18 @@ ESP32 DEVKIT DOIT KIT는 WROOM-32 모듈을이 장착되었으며 USB 포트와 
 [ESP-WROOM-32 MODULE DATASHEET링크](https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf)
 
 어댑터 PCB 기능
- 1. 터치센서 
- 2. RGB LED (NEO PIXEL)
- 3. LED  3색
+ 1. 터치센서(정전용량)
+ 2. RGB LED (SK6812 * 2EA)
+ 3. LED  *3색
  4. SD MEMORY(SPI 방식)
  5. 외장 배터리 연결가능 :JP3
  6. 아날로그 비디오 및 오디오 출력 : JP2
  7. PUSH S/W * 2EA
- 8. CAN-BUS
+ 8. THERMO COUPLE 측정
+ 9. CAN-BUS
+10. BATTERY 전압 측정
+11. UART 방식 HMI LCD 연결포트(NEXTION LCD)
+12. 외부 I2C 연결 커넥터
 
 어댑터 PCB 회로
 
