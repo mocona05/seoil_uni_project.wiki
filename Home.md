@@ -8,16 +8,11 @@ ESP2 DOIT KIET는 ESPRESSIF사의 ESP32 MODEL을 사용한 제품이다.
 
 ![ESP32 DEVKIT DOIT 이미지](https://user-images.githubusercontent.com/11598835/96086997-1f078280-0efe-11eb-97f0-928dc4777cde.png)
 
-
-
-
 ESP32 DEVKIT DOIT KIT는 WROOM-32 모듈을이 장착되었으며 USB 포트와 전원 공급용 레귤레이터와 전원 LED, GPIO로 제어가능한 LED가 1개 실장되어 있다.
 
 [ESP-WROOM-32 MODULE DATASHEET링크](https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf)
 
 어댑터 PCB 회로
-
-<img src="https://user-images.githubusercontent.com/11598835/96087397-bec51080-0efe-11eb-92fd-a57f4e27fd32.png">
 
 ![학습용 어댑터 PCB 회로](https://user-images.githubusercontent.com/11598835/96087331-a5bc5f80-0efe-11eb-81ba-360de21daddd.png)
 
