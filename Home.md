@@ -17,6 +17,8 @@ ESP32 DEVKIT DOIT KIT는 WROOM-32 모듈을이 장착되었으며 USB 포트와 
 
 어댑터 PCB 회로
 
+<img src="https://user-images.githubusercontent.com/11598835/96087397-bec51080-0efe-11eb-92fd-a57f4e27fd32.png">
+
 ![학습용 어댑터 PCB 회로](https://user-images.githubusercontent.com/11598835/96087331-a5bc5f80-0efe-11eb-81ba-360de21daddd.png)
 
 어댑터 PCB 외관
