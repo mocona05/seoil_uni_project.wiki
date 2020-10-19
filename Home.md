@@ -15,4 +15,11 @@ ESP32 DEVKIT DOIT KIT는 WROOM-32 모듈을이 장착되었으며 USB 포트와 
 
 [ESP-WROOM-32 MODULE DATASHEET링크](https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf)
 
+어댑터 PCB 회로
+
 ![학습용 어댑터 PCB 회로](https://user-images.githubusercontent.com/11598835/96087331-a5bc5f80-0efe-11eb-81ba-360de21daddd.png)
+
+어댑터 PCB 외관
+
+![2D PCB 외관](https://user-images.githubusercontent.com/11598835/96087193-71e13a00-0efe-11eb-8aa7-b5da6ddde902.png)
+![3D PCB 외관](https://user-images.githubusercontent.com/11598835/96398372-ad357e80-1206-11eb-90f1-ac7ee1629436.png)
